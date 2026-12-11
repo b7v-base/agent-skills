@@ -1,41 +1,65 @@
 # Agent Skills
 
-A personal collection of modular skills built on the open **Agent Skills** standard (`SKILL.md` + `references/`). Designed for progressive disclosure: agents read compact routing instructions first and load domain-specific reference files on demand.
+[English](#english) | [Русский](#русский)
 
 ---
 
-## Repository Structure
+## English
 
-```text
-agent-skills/
-└── pishi-sokrashchay/          # Copywriting & editing in Russian informational style
-    ├── SKILL.md                # Core workflow, briefing logic, and triggers
-    └── references/             # Modular rulebooks loaded on demand
-        ├── 01-words.md
-        ├── 02-sentences.md
-        ├── 03-paragraphs-lists.md
-        ├── 04-bureaucracy.md
-        └── 05-structure-and-genres.md
-```
+A personal library of modular skills for AI agents built on the open **Agent Skills** standard (`SKILL.md` + `references/`).
 
-## Compatibility
+### Architecture: Progressive Disclosure
 
-* **Native support:** Claude (Claude Code, Desktop, Web), Gemini Skills, Cursor, Windsurf, Cline, OpenAI Codex CLI.
-* **Custom pipelines (Python / n8n / API):** Pass `SKILL.md` into the system prompt and expose `references/` via tool-calling or RAG.
+Each skill is designed to keep the agent's context window clean and focused:
+1. **Routing & Workflow (`SKILL.md`):** The agent reads only compact instructions, triggers, and briefing rules first.
+2. **On-Demand Knowledge (`references/`):** Heavy rulebooks, checklists, and examples are split into modular Markdown files and loaded strictly when needed for the current task.
+
+### Available Skills
+
+<!-- SKILLS-LIST-EN:START -->
+| Skill | Purpose | References | Status |
+| :--- | :--- | :--- | :--- |
+| **[`pishi-sokrashchay`](./pishi-sokrashchay/)** | Copywriting and editing Russian texts in the Informational Style (*"Write, Cut 2025"* methodology), with smart pre-generation briefing. | `01-words.md`, `02-sentences.md`, `03-paragraphs-lists.md`, `04-bureaucracy.md`, `05-structure-and-genres.md` | Active |
+<!-- SKILLS-LIST-EN:END -->
+
+### Installation & Compatibility
+
+* **Claude Code / Cursor / Windsurf / Cline:**
+  Copy the desired skill folder into your project or global skills directory (e.g., `.claude/skills/<skill-name>/` or `.cursor/skills/<skill-name>/`).
+* **Gemini:**
+  Import or save the skill via the built-in Gemini Skills manager.
+* **Custom GPT / OpenAI Projects:**
+  Paste the contents of `SKILL.md` into **Instructions** and upload the files from `references/` into **Knowledge**.
+* **Custom Pipelines (Python / n8n / API):**
+  Pass `SKILL.md` into the system prompt and expose `references/*.md` via a file-reading tool call or RAG.
 
 ---
 
-## О репозитории
+## Русский
 
-Библиотека переиспользуемых скиллов для ИИ-агентов в открытом файловом формате **Agent Skills** (`SKILL.md` + папка `references/`).
+Персональная библиотека модульных скиллов для ИИ-агентов в открытом файловом формате **Agent Skills** (`SKILL.md` + папка `references/`).
 
-### Принцип работы
-Скиллы спроектированы по принципу **прогрессивной загрузки (Progressive Disclosure)**: агент сначала считывает только компактный алгоритм действий и триггеры из `SKILL.md`, а объёмные тематические справочники из `references/` подгружает точечно — только когда они нужны под конкретную задачу. Это снижает расход токенов и удерживает фокус модели на правилах.
+### Принцип работы: Progressive Disclosure
 
-### Состав
-* **`pishi-sokrashchay`** — редактор и копирайтер на русском языке по методологии информационного стиля («Пиши, сокращай 2025»). Включает бриф-опрос при нехватке вводных и 5 модульных справочников по работе со словами, синтаксисом, абзацами, канцеляритом и форматами текстов.
+Скиллы спроектированы по принципу прогрессивной (ленивой) загрузки, чтобы экономить токены и удерживать фокус модели:
+1. **Алгоритм и триггеры (`SKILL.md`):** Агент сначала считывает только компактную инструкцию, логику брифа и правила самопроверки.
+2. **Справочники по запросу (`references/`):** Объёмные правила, шаблоны жанров и примеры вынесены в модульные файлы и подгружаются точечно — только под конкретную задачу.
 
-### Подключение
-* **Claude Code / Cursor / CLI-агенты:** скопировать папку нужного скилла в `.claude/skills/` или `.cursor/skills/`.
-* **Gemini:** импортировать или сохранить через встроенный менеджер скиллов.
-* **Custom GPT / API / n8n:** передать содержимое `SKILL.md` в системный промпт, а файлы из `references/` подключить в базу знаний (Knowledge) или через tool-call чтения файлов.
+### Реестр скиллов
+
+<!-- SKILLS-LIST-RU:START -->
+| Скилл | Назначение | Референсы | Статус |
+| :--- | :--- | :--- | :--- |
+| **[`pishi-sokrashchay`](./pishi-sokrashchay/)** | Написание и редактура текстов на русском языке в инфостиле (методология *«Пиши, сокращай 2025»*), с уточняющим брифом перед генерацией. | `01-words.md`, `02-sentences.md`, `03-paragraphs-lists.md`, `04-bureaucracy.md`, `05-structure-and-genres.md` | Активен |
+<!-- SKILLS-LIST-RU:END -->
+
+### Подключение и совместимость
+
+* **Claude Code / Cursor / Windsurf / Cline:**
+  Скопируйте папку нужного скилла в директорию скиллов проекта или системы (например, `.claude/skills/<skill-name>/` или `.cursor/skills/<skill-name>/`).
+* **Gemini:**
+  Импортируйте или сохраните скилл через встроенный менеджер скиллов.
+* **Custom GPT / OpenAI Projects:**
+  Вставьте содержимое `SKILL.md` в поле **Instructions**, а файлы из папки `references/` загрузите в базу знаний (**Knowledge**).
+* **Свои пайплайны (Python / n8n / API):**
+  Передайте `SKILL.md` в системный промпт, а доступ к файлам `references/*.md` организуйте через tool-call чтения файлов или RAG.
