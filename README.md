@@ -19,7 +19,7 @@ Each skill is designed to keep the agent's context window clean and focused:
 <!-- SKILLS-LIST-EN:START -->
 | Skill | Purpose | References | Status |
 | :--- | :--- | :--- | :--- |
-| **[`pishi-sokrashchay`](./pishi-sokrashchay/)** | Copywriting and editing Russian texts in the Informational Style (*"Write, Cut 2025"* methodology), with smart pre-generation briefing. | `01-words.md`, `02-sentences.md`, `03-paragraphs-lists.md`, `04-bureaucracy.md`, `05-structure-and-genres.md` | Active |
+| [`pishi-sokrashchay`](./pishi-sokrashchay/) | Пишет и редактирует любые тексты (посты, письма, карточки товаров, лендинги, объявления, статьи, вакансии) в информационном стиле по методологии книги «Пиши, сокращай 2025» Максима Ильяхова и Людмилы Сарычевой. Используй этот скилл всегда, когда пользователь просит написать текст с нуля, переписать черновик, убрать воду и канцелярит или оформить сильный информационный текст. | 5 files (`references/`) | Active |
 <!-- SKILLS-LIST-EN:END -->
 
 ### Installation & Compatibility
@@ -50,7 +50,7 @@ Each skill is designed to keep the agent's context window clean and focused:
 <!-- SKILLS-LIST-RU:START -->
 | Скилл | Назначение | Референсы | Статус |
 | :--- | :--- | :--- | :--- |
-| **[`pishi-sokrashchay`](./pishi-sokrashchay/)** | Написание и редактура текстов на русском языке в инфостиле (методология *«Пиши, сокращай 2025»*), с уточняющим брифом перед генерацией. | `01-words.md`, `02-sentences.md`, `03-paragraphs-lists.md`, `04-bureaucracy.md`, `05-structure-and-genres.md` | Активен |
+| [`pishi-sokrashchay`](./pishi-sokrashchay/) | Пишет и редактирует любые тексты (посты, письма, карточки товаров, лендинги, объявления, статьи, вакансии) в информационном стиле по методологии книги «Пиши, сокращай 2025» Максима Ильяхова и Людмилы Сарычевой. Используй этот скилл всегда, когда пользователь просит написать текст с нуля, переписать черновик, убрать воду и канцелярит или оформить сильный информационный текст. | 5 файлов (`references/`) | Активен |
 <!-- SKILLS-LIST-RU:END -->
 
 ### Подключение и совместимость
