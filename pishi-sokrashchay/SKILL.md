@@ -1,6 +1,7 @@
 ---
 name: pishi-sokrashchay
 description: Пишет и редактирует любые тексты (посты, письма, карточки товаров, лендинги, объявления, статьи, вакансии) в информационном стиле по методологии книги «Пиши, сокращай 2025» Максима Ильяхова и Людмилы Сарычевой. Используй этот скилл всегда, когда пользователь просит написать текст с нуля, переписать черновик, убрать воду и канцелярит или оформить сильный информационный текст.
+description_en: Writes and edits any texts (posts, emails, product listings, landing pages, announcements, articles, job postings) in Russian informational style based on the methodology from "Write, Shorten 2025" by Maxim Ilyakhov and Lyudmila Sarycheva. Always use this skill when the user asks to write a text from scratch, rewrite a draft, remove fluff and bureaucratese, or craft a clear, strong informational text.
 ---
 
 # Пиши, сокращай (Infostyle Writer)
