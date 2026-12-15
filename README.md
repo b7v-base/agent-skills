@@ -19,6 +19,7 @@ Each skill is designed to keep the agent's context window clean and focused:
 <!-- SKILLS-LIST-EN:START -->
 | Skill | Purpose | References | Status |
 | :--- | :--- | :--- | :--- |
+| [`ai-character-profile-architect`](./ai-character-profile-architect/) | Builds a launch-ready AI influencer persona for a given niche — name, backstory, visual identity, USP, content system, monetization, tech stack, and a 30-day launch plan. Use when the user needs an influencer character, not just a "personality description". | — | Active |
 | [`pishi-sokrashchay`](./pishi-sokrashchay/) | Writes and edits any texts (posts, emails, product listings, landing pages, announcements, articles, job postings) in Russian informational style based on the methodology from "Write, Shorten 2025" by Maxim Ilyakhov and Lyudmila Sarycheva. Always use this skill when the user asks to write a text from scratch, rewrite a draft, remove fluff and bureaucratese, or craft a clear, strong informational text. | 5 files (`references/`) | Active |
 <!-- SKILLS-LIST-EN:END -->
 
@@ -50,6 +51,7 @@ Each skill is designed to keep the agent's context window clean and focused:
 <!-- SKILLS-LIST-RU:START -->
 | Скилл | Назначение | Референсы | Статус |
 | :--- | :--- | :--- | :--- |
+| [`ai-character-profile-architect`](./ai-character-profile-architect/) | Builds a launch-ready AI influencer persona for a given niche — name, backstory, visual identity, USP, content system, monetization, tech stack, and a 30-day launch plan. Use when the user needs an influencer character, not just a "personality description". | — | Активен |
 | [`pishi-sokrashchay`](./pishi-sokrashchay/) | Пишет и редактирует любые тексты (посты, письма, карточки товаров, лендинги, объявления, статьи, вакансии) в информационном стиле по методологии книги «Пиши, сокращай 2025» Максима Ильяхова и Людмилы Сарычевой. Используй этот скилл всегда, когда пользователь просит написать текст с нуля, переписать черновик, убрать воду и канцелярит или оформить сильный информационный текст. | 5 файлов (`references/`) | Активен |
 <!-- SKILLS-LIST-RU:END -->
 
