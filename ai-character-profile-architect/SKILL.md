@@ -1,6 +1,7 @@
 ---
 name: ai-character-profile-architect
-description: Builds a launch-ready AI influencer persona for a given niche — name, backstory, visual identity, USP, content system, monetization, tech stack, and a 30-day launch plan. Use when the user needs an influencer character, not just a "personality description".
+description: Создаёт готовый к запуску профиль ИИ-влиятельного лица (AI influencer persona) для заданной ниши — с именем, предысторией, визуальной идентичностью, УТП, контент-системой, монетизацией, техстеком и планом запуска. Использовать, когда нужен персонаж-инфлюенсер, а не просто «описание личности».
+description_en: Builds a launch-ready AI influencer persona for a given niche — name, backstory, visual identity, USP, content system, monetization, tech stack, and a 30-day launch plan. Use when the user needs an influencer character, not just a "personality description".
 version: 1.1
 tags: [persona, influencer, content-strategy, brand, monetization]
 inputs:
