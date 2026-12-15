@@ -51,7 +51,7 @@ Each skill is designed to keep the agent's context window clean and focused:
 <!-- SKILLS-LIST-RU:START -->
 | Скилл | Назначение | Референсы | Статус |
 | :--- | :--- | :--- | :--- |
-| [`ai-character-profile-architect`](./ai-character-profile-architect/) | Builds a launch-ready AI influencer persona for a given niche — name, backstory, visual identity, USP, content system, monetization, tech stack, and a 30-day launch plan. Use when the user needs an influencer character, not just a "personality description". | — | Активен |
+| [`ai-character-profile-architect`](./ai-character-profile-architect/) | Создаёт готовый к запуску профиль ИИ-влиятельного лица (AI influencer persona) для заданной ниши — с именем, предысторией, визуальной идентичностью, УТП, контент-системой, монетизацией, техстеком и планом запуска. Использовать, когда нужен персонаж-инфлюенсер, а не просто «описание личности». | — | Активен |
 | [`pishi-sokrashchay`](./pishi-sokrashchay/) | Пишет и редактирует любые тексты (посты, письма, карточки товаров, лендинги, объявления, статьи, вакансии) в информационном стиле по методологии книги «Пиши, сокращай 2025» Максима Ильяхова и Людмилы Сарычевой. Используй этот скилл всегда, когда пользователь просит написать текст с нуля, переписать черновик, убрать воду и канцелярит или оформить сильный информационный текст. | 5 файлов (`references/`) | Активен |
 <!-- SKILLS-LIST-RU:END -->
 
